@@ -47,7 +47,7 @@ export const profile = {
   // Y2K, used as the "wired since" counter on the lain page (/)
   wiredSince: "2000-01-01T00:00:00Z",
   resume:
-    "https://drive.google.com/file/d/1Z81kZeKCO6E4ZN3i4wiweN-G9bnJlnzJ/view",
+    "https://drive.google.com/file/d/1HduUnrRsWDz-0q-TP9fXiHbQnuRT8x_4/view",
   socials: [
     { label: "Twitter", href: "https://x.com/not_so_lain", icon: "x" },
     { label: "Instagram", href: "https://www.instagram.com/not_so_lain/", icon: "instagram" },
