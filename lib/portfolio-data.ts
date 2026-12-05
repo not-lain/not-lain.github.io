@@ -1,5 +1,5 @@
 // Single source of truth for the portfolio content.
-// Rendered by the lain page (app/page.tsx), the classic page (app/hafedh/page.tsx) and the terminal.
+// Rendered by the classic page (app/page.tsx), the lain page (app/hafedh/page.tsx) and the terminal.
 
 export type Segment = { text: string; href?: string }
 
@@ -422,7 +422,7 @@ export const talks: Talk[] = [
   },
 ]
 
-// 88x31 buttons, shown on / and /buttons
+// 88x31 buttons, shown on /hafedh and /buttons
 export type Badge = { name: string; href: string; src: string }
 
 export const SITE = "https://not-lain.github.io"

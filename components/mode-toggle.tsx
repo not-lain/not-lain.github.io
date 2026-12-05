@@ -17,7 +17,7 @@ import {
 export function ModeToggle({ className }: { className?: string }) {
   const { setTheme } = useTheme()
   const pathname = usePathname()
-  const onHafedh = pathname === "/hafedh"
+  const onClassic = pathname === "/"
 
   return (
     <DropdownMenu>
@@ -38,14 +38,14 @@ export function ModeToggle({ className }: { className?: string }) {
           Dark
         </DropdownMenuItem>
         <DropdownMenuItem asChild>
-          <Link href={onHafedh ? "/" : "/hafedh"}>
+          <Link href={onClassic ? "/hafedh" : "/"}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/favicon.ico"
               alt=""
               className="mr-2 h-4 w-4 rounded-sm"
             />
-            {onHafedh ? "Lain" : "Not Lain"}
+            {onClassic ? "Lain" : "Not Lain"}
           </Link>
         </DropdownMenuItem>
       </DropdownMenuContent>

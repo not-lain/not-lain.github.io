@@ -146,7 +146,7 @@ export function Terminal() {
         }
         // hidden: not in ls, help or tab completion, and only on an exact match
         if (target === "hafedh") {
-          router.push("/hafedh")
+          router.push("/")
           return out("leaving the wired...")
         }
         const id = SECTIONS.find((s) => s === target || s.startsWith(target))

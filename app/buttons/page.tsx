@@ -18,7 +18,7 @@ export default function ButtonsPage() {
       <div className="lain-page">
         <nav className="lain-topbar">
           <div className="lain-breadcrumb">
-            <Link href="/">home</Link>
+            <Link href="/hafedh">home</Link>
             <span className="sep">/</span>
             <span className="here">buttons</span>
           </div>
